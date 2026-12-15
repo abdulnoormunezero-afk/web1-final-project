@@ -1,13 +1,65 @@
-* {
-  box-sizing: border-box;
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
   margin: 0;
   padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
 }
 
 body {
-  background-color: #fff;
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: '';
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
   color: #222;
-  font-family: 'Open Sans', sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-size: 14px;
   line-height: 1.5;
 }
@@ -19,25 +71,25 @@ img {
 
 h1 {
   font-size: 64px;
-  font-weight: 700;
+  font-weight: bold;
   line-height: 1.4;
 }
 
 h2 {
   font-size: 48px;
-  font-weight: 700;
+  font-weight: bold;
   margin-bottom: 10px;
 }
 
 h3 {
   font-size: 32px;
-  font-weight: 700;
+  font-weight: bold;
   margin-bottom: 10px;
 }
 
 h4 {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: bold;
 }
 
 p {
@@ -60,9 +112,6 @@ textarea {
 }
 
 .header img {
-  background-color: #c78c06;
-  box-sizing: content-box;
-  padding-right: calc(100% - 100px);
   width: 100px;
 }
 
@@ -77,7 +126,12 @@ textarea {
   text-align: center;
 }
 
-.nav li:first-child a {
+.nav li:nth-child(1) a {
+  background-color: #c78c06;
+  color: #222;
+}
+
+.nav a:hover {
   background-color: #c78c06;
   color: #222;
 }
@@ -87,7 +141,7 @@ textarea {
 }
 
 .search input {
-  flex: 1;
+  flex-grow: 1;
   font-size: 16px;
   min-width: 0;
   padding: 8px;
@@ -97,6 +151,237 @@ textarea {
   background-color: #222;
   border: 1px solid #c78c06;
   color: #c78c06;
-  cursor: pointer;
   padding: 8px;
 }
+
+.banner {
+  background-image: url("../images/main-banner.jpg");
+  background-position: center;
+  background-size: cover;
+  padding: 60px 0;
+}
+
+.banner > img {
+  display: none;
+}
+
+.banner-content {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 15px;
+}
+
+.connect-button {
+  background-color: #c78c06;
+  color: #222;
+  display: inline-block;
+  font-size: 20px;
+  padding: 25px;
+}
+
+.about {
+  background-color: #ffe6ac;
+  padding: 15px;
+}
+
+.about img {
+  width: 100%;
+}
+
+.about-content {
+  padding-top: 15px;
+}
+
+.services {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 15px;
+}
+
+.service-list {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr;
+}
+
+.service {
+  background-color: #ffe6ac;
+}
+
+.service img {
+  width: 100%;
+}
+
+.service-content {
+  padding: 15px;
+}
+
+.plan-button {
+  background-color: #222;
+  color: white;
+  display: inline-block;
+  font-size: 20px;
+  padding: 25px;
+  text-align: center;
+}
+
+.vision {
+  background-image: url("../images/vision.jpg");
+  background-position: center;
+  background-size: cover;
+  color: white;
+  padding: 20px 15px;
+}
+
+.vision > img {
+  display: none;
+}
+
+.vision-content {
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.vision h2 {
+  font-size: 32px;
+}
+
+.learn-button {
+  background-color: #222;
+  border: 1px solid #c78c06;
+  color: white;
+  display: inline-block;
+  font-size: 20px;
+  padding: 25px;
+}
+
+.team {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 15px;
+}
+
+.team-member {
+  background-color: #ffe6ac;
+  margin-bottom: 15px;
+}
+
+.team-member img {
+  width: 100%;
+}
+
+.team-content {
+  padding: 15px;
+}
+
+.team-content h3 {
+  margin-bottom: 0;
+}
+
+.team-content h4 {
+  border-bottom: 2px solid #c78c06;
+  padding-bottom: 5px;
+}
+
+.contact {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 15px;
+}
+
+.message,
+.hours,
+.location {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  display: block;
+}
+
+.form-group input,
+.form-group textarea {
+  border: 1px solid #222;
+  display: block;
+  padding: 8px;
+  width: 100%;
+}
+
+.form-group textarea {
+  height: 150px;
+}
+
+.contact-form button {
+  background-color: #222;
+  border: 0;
+  color: #c78c06;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.hours table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.hours th,
+.hours td {
+  border: 1px solid #222;
+  padding: 15px;
+}
+
+.hours th {
+  background-color: #ffe6ac;
+  text-align: center;
+}
+
+.location iframe {
+  border: 0;
+  height: 400px;
+  width: 100%;
+}
+
+.footer {
+  background-color: #222;
+  color: #c78c06;
+  padding: 15px;
+}
+
+.footer p {
+  margin: 15px auto;
+  max-width: 1200px;
+}
+
+.footer a {
+  color: #c78c06;
+  text-decoration: underline;
+}
+
+@media screen and (min-width: 760px) {
+  h1 {
+    font-size: 80px;
+  }
+
+  h2 {
+    font-size: 54px;
+  }
+
+  h3 {
+    font-size: 36px;
+  }
+
+  .header {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 35px 15px;
+  }
