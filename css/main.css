@@ -385,3 +385,32 @@ textarea {
     max-width: 1200px;
     padding: 35px 15px;
   }
+
+   .nav {
+    flex-grow: 1;
+  }
+
+  .nav ul {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .nav a {
+    padding: 20px 10px;
+  }
+
+  .search {
+    width: 22%;
+  }
+
+  .banner {
+    padding: 45px 15px;
+  }
+
+  .about {
+    align-items: center;
+    display: flex;
+    gap: 15px;
+    margin: 0 auto;
+    max-width: 1200px;
+  }
